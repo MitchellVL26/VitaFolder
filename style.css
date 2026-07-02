@@ -1,3 +1,142 @@
+body{
+    background-color: cornsilk;
+}
+
 h1{
     color: red;
+}
+
+p{
+    margin-top: 0px;
+}
+
+.Dixon {
+    position: fixed;
+   top: 150px;
+   left: 310px;
+    background-image: url("https://speedcafe.com/wp-content/uploads/2026/06/Scott-Dixon-XPEL-Grand-Prix-at-Road-America-By_-Joe-Skibinski_Large-Image-Without-Watermark_m158434.jpg");
+    height: 300px;
+    width: 300px;
+    background-position: 50% 50%;
+    background-size: cover;
+    border-width: 5px;
+    border-style: solid;
+    border-color: Black;
+}
+
+.Dixonbutton{
+    color: Black;
+    text-decoration: none;
+}
+
+.Silverstone{
+   position: fixed;
+   top: 150px;
+   left: 0px;
+    background-image: url("https://images.ctfassets.net/gy95mqeyjg28/5z5jSKwuSdbApIUXvWVMpH/07ed3f4ad11b56f529f8949b4d62057e/McL_Gem_shot_1_F3Q__HERO_IMAGE_.jpg?w=3840&q=75&fm=webp&fit=fill");
+    height: 300px;
+    width: 300px;
+    background-position: 50% 50%;
+    background-size: cover;
+    border-width: 5px;
+    border-style: solid;
+    border-color: green;
+}
+
+.Silverstonebutton{
+    color: green;
+    text-decoration: none;
+}
+
+.Gresini{
+    position: fixed;
+   top: 150px;
+   left: 620px;
+    background-image: url("https://www.gresiniracing.com/wp-content/uploads/2025/03/Gara_MarquezA_MotoGP_R1_Buriram_2025-36-scaled.jpg");
+    height: 300px;
+    width: 300px;
+    background-position: 50% 50%;
+    background-size: cover;
+    border-width: 5px;
+    border-style: solid;
+    border-color: white;
+}
+
+.Gresinibutton{
+    color: white;
+    text-decoration: none;
+}
+
+.Midohio{
+    position: fixed;
+   top: 150px;
+   left: 930px;
+    background-image: url("https://www.indycar.com/-/media/IndyCar/News/Standard/2024/07/07-07-MidOhio-Action.jpg?w=450");
+    height: 300px;
+    width: 300px;
+    background-position: 50% 50%;
+    background-size: cover;
+    border-width: 5px;
+    border-style: solid;
+    border-color: rgb(105, 105, 211);
+}
+
+.Midohiobutton{
+    color: rgb(210, 210, 255);
+    text-decoration: none;
+}
+
+.Verstappen{
+    position: fixed;
+   top: 150px;
+   left: 1240px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0KZ_AjxvdnrVw4lkQ5hMYAUPuSoeDvuKGPv8RLNLamLupxd27qe6RCvM&s=10");
+    height: 300px;
+    width: 300px;
+    background-position: 50% 50%;
+    background-size: cover;
+    border-width: 5px;
+    border-style: solid;
+    border-color: Black;
+}
+
+.Verstappenbutton{
+    color: white;
+    text-decoration: none;
+}
+
+ul{
+    margin: 0px;
+    padding: 0px;
+    list-style-type: none;
+    position: fixed;
+    top: 470px;
+    left: -10px;
+
+}
+
+.ul2{
+     margin: 0px;
+    padding: 0px;
+    list-style-type: none;
+    position: fixed;
+    top: 470px;
+    left: 1290px;
+}
+
+li a{
+    width: 200px;
+    height: 10px;
+    background-color: blue;
+    padding: 20px;
+    border-left: solid 4px black;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+li a:hover{
+    color: black;
+    border-left: solid 4px white;
+    background-color: yellow;
 }
